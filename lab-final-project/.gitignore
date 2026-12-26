@@ -1,0 +1,7 @@
+.venv/
+.github/
+__pycache__/
+*.pyc
+outputs/
+figures/
+dashboard.html
